@@ -1,6 +1,6 @@
 # Retro IDE C4 model
 
-[workspace.dsl](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/workspace.dsl) is the current Structurizr model. [Design snapshot `design-12-mcp-viewmodel-context`](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/manifest.json) defines ViewModels as public MCP context contracts. Earlier snapshots record [the IDE MCP host](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-11-ide-mcp-tools/manifest.json), [language servers](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-10-language-servers/manifest.json), [Git integration](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-09-git-integration/manifest.json), [Project Explorer](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-08-workspace-explorer/manifest.json), the [source editor](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-07-source-editor/manifest.json), [emulator integration](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-06-emulator-integration/manifest.json), the [system wait cursor](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-05-system-wait-cursor/manifest.json), [controller ownership and tabbed editing](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-04-controller-ownership/manifest.json), [MVVM Toolkit and view events](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-03-mvvm-view-events/manifest.json), [command localization](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-02-command-localization/manifest.json), [SimpleMVC and CQRS](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-01-mvc-commanding/manifest.json), and [the IDE migration](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-00-ide-split/manifest.json). The project currently has wireframes, storyboards, and target presets. Components tagged `Planned` describe implementation work.
+[workspace.dsl](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/workspace.dsl) is the current Structurizr model. [Design snapshot `design-12-mcp-viewmodel-context`](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/manifest.json) defines ViewModels as public MCP context contracts. Earlier snapshots record [the IDE MCP host](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-11-ide-mcp-tools/manifest.json), [language servers](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-10-language-servers/manifest.json), [Git integration](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-09-git-integration/manifest.json), [Project Explorer](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-08-workspace-explorer/manifest.json), the [source editor](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-07-source-editor/manifest.json), [emulator integration](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-06-emulator-integration/manifest.json), the [system wait cursor](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-05-system-wait-cursor/manifest.json), [controller ownership and tabbed editing](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-04-controller-ownership/manifest.json), [MVVM Toolkit and view events](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-03-mvvm-view-events/manifest.json), [command localization](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-02-command-localization/manifest.json), [SimpleMVC and CQRS](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-01-mvc-commanding/manifest.json), and [the IDE migration](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/design-00-ide-split/manifest.json). The [Phase 01 candidate](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/manifest.json) records the implemented workbench and scoped MCP focus. Independent acceptance remains open. Components tagged `Planned` describe later work.
 
 | View | What it shows |
 | --- | --- |
@@ -11,6 +11,7 @@
 | [Emulator bundle install](#emulator-bundle-install) | Select, verify, and install a bucket release, then resolve a project's pinned entry points |
 | [Emulator session contract](#emulator-session-contract) | Negotiate a session, use typed capability ports, and receive separate control and media streams |
 | [Command dispatch](#command-dispatch) | Workbench command through its registered owner, CQRS, and result delivery on the Avalonia UI thread |
+| [Workbench focus through UI and MCP](#workbench-focus-through-ui-and-mcp) | Toolbar, menu, shortcut, stdio and HTTP use one typed focus operation |
 | [MCP tool dispatch](#mcp-tool-dispatch) | Read the public editor ViewModel context, dispatch the scoped operation through CQRS, and return the result to the calling agent |
 | [Tabbed document save](#tabbed-document-save) | An editor tab registers with the document controller, which owns save dispatch and result delivery |
 | [Source editor workflow](#source-editor-workflow) | Open a diagnostic's source location in the AvaloniaEdit tab |
@@ -45,7 +46,7 @@ See the [Structurizr DSL reference](https://docs.structurizr.com/dsl/language) a
 
 ### System context
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-SystemContext.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-SystemContext.mmd)
 
 ```mermaid
 graph LR
@@ -103,7 +104,7 @@ graph LR
 
 ### Containers
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-Containers.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-Containers.mmd)
 
 ```mermaid
 graph LR
@@ -140,7 +141,7 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       3("<div style='font-weight: bold'>Retro IDE Desktop</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, Avalonia, Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Owns the workbench, user<br />workflows, selected-session<br />state, and emulator adapter<br />components.</div>")
-      style 3 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 3 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       35[("<div style='font-weight: bold'>Local Workspace Settings</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local files]</div><div style='font-size: 80%; margin-top:10px'>Stores IDE layout, workspace<br />roots and explorer state,<br />preferences, language server<br />registrations, bucket<br />configuration, and project<br />settings with target preset,<br />pinned bundle, and artifact<br />references.</div>")]
       style 35 fill:#275c60,stroke:#d9a669,color:#ffffff
       36[("<div style='font-weight: bold'>Workspace Project and Folder Files</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local filesystem]</div><div style='font-size: 80%; margin-top:10px'>Contains selected projects,<br />source files, artifacts, and<br />Git worktrees and metadata<br />where present.</div>")]
@@ -148,7 +149,7 @@ graph LR
       37[("<div style='font-weight: bold'>Local Emulator Bundle Store</div><div style='font-size: 70%; margin-top: 0px'>[Container: Per-user filesystem]</div><div style='font-size: 80%; margin-top:10px'>Holds verified, versioned<br />emulator archives and<br />expanded binaries, bindings,<br />install receipts, and the<br />last valid bucket metadata<br />for offline use.</div>")]
       style 37 fill:#275c60,stroke:#d9a669,color:#ffffff
       38("<div style='font-weight: bold'>MCP Stdio Bridge</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, ModelContextProtocol]</div><div style='font-size: 80%; margin-top:10px'>Launched by CLI clients to<br />attach MCP tools to the<br />selected running Retro IDE<br />instance.</div>")
-      style 38 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 38 fill:#235c49,stroke:#184033,color:#ffffff
     end
 
     47-. "<div>Returns results and sends<br />diagnostics and workspace<br />requests</div><div style='font-size: 70%'>[JSON-RPC over stdio]</div>" .->3
@@ -176,7 +177,7 @@ graph LR
 
 ### Desktop components
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-DesktopComponents.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-DesktopComponents.mmd)
 
 ```mermaid
 graph LR
@@ -205,12 +206,12 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         12("<div style='font-weight: bold'>Editor Tab ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>One observable IView per<br />editor tab. The ViewModel<br />defines the public MCP<br />context for its workspace,<br />document, view key, and<br />revision.</div>")
         style 12 fill:#275c60,stroke:#d9a669,color:#ffffff
         13("<div style='font-weight: bold'>Language Services</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET, LSP JSON-RPC client]</div><div style='font-size: 80%; margin-top:10px'>Manages configured language<br />server sessions by workspace<br />and language. Synchronizes<br />versioned editor buffers,<br />negotiates capabilities, and<br />correlates completion,<br />navigation, diagnostics, and<br />edits.</div>")
@@ -226,9 +227,9 @@ graph LR
         18("<div style='font-weight: bold'>Source Editor</div><div style='font-size: 70%; margin-top: 0px'>[Component: AvaloniaEdit.TextEditor]</div><div style='font-size: 80%; margin-top:10px'>Renders the per-tab buffer,<br />caret, selection, undo<br />history, highlighting,<br />diagnostics links, and<br />breakpoint markers. Keeps<br />document and debugger<br />commands on the registered<br />view's dispatch path.</div>")
         style 18 fill:#275c60,stroke:#d9a669,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         21("<div style='font-weight: bold'>Project and Launch Workflow</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Selects the target preset,<br />runs the configured build,<br />opens source diagnostics, and<br />launches or attaches after a<br />successful build.</div>")
         style 21 fill:#275c60,stroke:#d9a669,color:#ffffff
         22("<div style='font-weight: bold'>Session Coordinator</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Opens a versioned adapter<br />session, owns its lifetime<br />and bundle lease, routes<br />typed capability requests,<br />and projects state, control<br />events, and bounded media<br />streams.</div>")
@@ -244,7 +245,7 @@ graph LR
         27("<div style='font-weight: bold'>Agent Gateway</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET and MCP]</div><div style='font-size: 80%; margin-top:10px'>Handles configured process<br />launch and attach for<br />authorized agent workflows.</div>")
         style 27 fill:#275c60,stroke:#d9a669,color:#ffffff
         28("<div style='font-weight: bold'>Retro IDE MCP Host</div><div style='font-size: 70%; margin-top: 0px'>[Component: Official MCP C# SDK, Microsoft.Extensions.Hosting, ASP.NET Core]</div><div style='font-size: 80%; margin-top:10px'>Exposes tools for every<br />supported IDE feature.<br />Generates context schemas<br />from the declared public<br />ViewModel members, validates<br />scope and live context, and<br />uses shared CQRS dispatch.</div>")
-        style 28 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 28 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         29("<div style='font-weight: bold'>Emulators Management View</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Browses buckets, compatible<br />releases, and installed<br />versions. Presents refresh,<br />install, update, rollback,<br />and remove actions and their<br />outcomes.</div>")
         style 29 fill:#275c60,stroke:#d9a669,color:#ffffff
         30("<div style='font-weight: bold'>Emulator Bundle Manager</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET, Git, JSON, SHA-256]</div><div style='font-size: 80%; margin-top:10px'>Reads Git bucket manifests at<br />a recorded commit, selects a<br />compatible host target,<br />verifies release archives,<br />and installs immutable<br />bundles with receipts.</div>")
@@ -252,15 +253,15 @@ graph LR
         31("<div style='font-weight: bold'>Adapter Catalog and Host Contract</div><div style='font-size: 70%; margin-top: 0px'>[Component: Versioned .NET contracts]</div><div style='font-size: 80%; margin-top:10px'>Loads the selected installed<br />binding and its factory.<br />Defines .NET session<br />identity, version<br />negotiation, capability<br />ports, typed results,<br />resumable events, and<br />separate media streams.</div>")
         style 31 fill:#275c60,stroke:#d9a669,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         6("<div style='font-weight: bold'>Localization Service</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET localization]</div><div style='font-size: 80%; margin-top:10px'>Resolves typed text and image<br />slugs through exact locale,<br />parent locales, and bundled<br />English. Formats messages and<br />refreshes workbench<br />presentation when the UI<br />culture changes.</div>")
-        style 6 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 6 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         7[("<div style='font-weight: bold'>Locale Catalogs</div><div style='font-size: 70%; margin-top: 0px'>[Component: BCP 47 locale tags]</div><div style='font-size: 80%; margin-top:10px'>Supplies versioned catalogs<br />of strings, message patterns,<br />and local SVG or PNG<br />resources. Includes the<br />bundled default catalog and<br />validated language packs.</div>")]
-        style 7 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 7 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         9("<div style='font-weight: bold'>Document Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch for editor<br />views that register directly<br />with it. Receives their<br />events, dispatches typed<br />document requests through the<br />shared CQRS entry point, and<br />delivers results to the<br />originating tab.</div>")
         style 9 fill:#275c60,stroke:#d9a669,color:#ffffff
       end
@@ -272,7 +273,7 @@ graph LR
       37[("<div style='font-weight: bold'>Local Emulator Bundle Store</div><div style='font-size: 70%; margin-top: 0px'>[Container: Per-user filesystem]</div><div style='font-size: 80%; margin-top:10px'>Holds verified, versioned<br />emulator archives and<br />expanded binaries, bindings,<br />install receipts, and the<br />last valid bucket metadata<br />for offline use.</div>")]
       style 37 fill:#275c60,stroke:#d9a669,color:#ffffff
       38("<div style='font-weight: bold'>MCP Stdio Bridge</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, ModelContextProtocol]</div><div style='font-size: 80%; margin-top:10px'>Launched by CLI clients to<br />attach MCP tools to the<br />selected running Retro IDE<br />instance.</div>")
-      style 38 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 38 fill:#235c49,stroke:#184033,color:#ffffff
     end
 
     13-. "<div>Routes typed<br />server-originated edits and<br />diagnostics through the main<br />MVC controller</div><div style='font-size: 70%'></div>" .->8
@@ -362,7 +363,7 @@ graph LR
 
 ### Adapter components
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-AdapterComponents.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-AdapterComponents.mmd)
 
 ```mermaid
 graph LR
@@ -385,7 +386,7 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         21("<div style='font-weight: bold'>Project and Launch Workflow</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Selects the target preset,<br />runs the configured build,<br />opens source diagnostics, and<br />launches or attaches after a<br />successful build.</div>")
         style 21 fill:#275c60,stroke:#d9a669,color:#ffffff
@@ -427,7 +428,7 @@ graph LR
 
 ### Emulator bundle install
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-EmulatorBundleInstall.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-EmulatorBundleInstall.mmd)
 
 ```mermaid
 graph LR
@@ -448,16 +449,16 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         22("<div style='font-weight: bold'>Session Coordinator</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Opens a versioned adapter<br />session, owns its lifetime<br />and bundle lease, routes<br />typed capability requests,<br />and projects state, control<br />events, and bounded media<br />streams.</div>")
         style 22 fill:#275c60,stroke:#d9a669,color:#ffffff
         29("<div style='font-weight: bold'>Emulators Management View</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Browses buckets, compatible<br />releases, and installed<br />versions. Presents refresh,<br />install, update, rollback,<br />and remove actions and their<br />outcomes.</div>")
@@ -467,11 +468,11 @@ graph LR
         31("<div style='font-weight: bold'>Adapter Catalog and Host Contract</div><div style='font-size: 70%; margin-top: 0px'>[Component: Versioned .NET contracts]</div><div style='font-size: 80%; margin-top:10px'>Loads the selected installed<br />binding and its factory.<br />Defines .NET session<br />identity, version<br />negotiation, capability<br />ports, typed results,<br />resumable events, and<br />separate media streams.</div>")
         style 31 fill:#275c60,stroke:#d9a669,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
       35[("<div style='font-weight: bold'>Local Workspace Settings</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local files]</div><div style='font-size: 80%; margin-top:10px'>Stores IDE layout, workspace<br />roots and explorer state,<br />preferences, language server<br />registrations, bucket<br />configuration, and project<br />settings with target preset,<br />pinned bundle, and artifact<br />references.</div>")]
@@ -513,7 +514,7 @@ graph LR
 
 ### Emulator session contract
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-EmulatorSessionContract.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-EmulatorSessionContract.mmd)
 
 ```mermaid
 graph LR
@@ -530,12 +531,12 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         22("<div style='font-weight: bold'>Session Coordinator</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Opens a versioned adapter<br />session, owns its lifetime<br />and bundle lease, routes<br />typed capability requests,<br />and projects state, control<br />events, and bounded media<br />streams.</div>")
         style 22 fill:#275c60,stroke:#d9a669,color:#ffffff
         23("<div style='font-weight: bold'>Emulation and Replay View</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Presents video, input<br />capture, host volume, and<br />available frame capture. A<br />seekable recording drives the<br />replay playhead; live<br />emulation shows elapsed time.</div>")
@@ -545,7 +546,7 @@ graph LR
         34("<div style='font-weight: bold'>ViceSharp Adapter</div><div style='font-size: 70%; margin-top: 0px'>[Component: ViceSharp gRPC contracts]</div><div style='font-size: 80%; margin-top:10px'>Attaches to a configured<br />ViceSharp host and maps<br />supported session, monitor,<br />media, video, input,<br />snapshot, and diagnostics<br />operations.</div>")
         style 34 fill:#275c60,stroke:#d9a669,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
     end
@@ -578,7 +579,7 @@ graph LR
 
 ### Command dispatch
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-CommandDispatch.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-CommandDispatch.mmd)
 
 ```mermaid
 graph LR
@@ -597,24 +598,24 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         21("<div style='font-weight: bold'>Project and Launch Workflow</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Selects the target preset,<br />runs the configured build,<br />opens source diagnostics, and<br />launches or attaches after a<br />successful build.</div>")
         style 21 fill:#275c60,stroke:#d9a669,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
     end
@@ -641,9 +642,82 @@ graph LR
   end
 ```
 
+### Workbench focus through UI and MCP
+
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-WorkbenchFocusParity.mmd)
+
+```mermaid
+graph LR
+  linkStyle default fill:#ffffff
+
+  subgraph diagram ["Dynamic View: Retro IDE - Retro IDE Desktop"]
+    style diagram fill:#ffffff,stroke:#ffffff
+
+    1["<div style='font-weight: bold'>Retro Developer</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Edits, builds, runs, tests,<br />and debugs software for a<br />selected retrocomputing<br />target.</div>"]
+    style 1 fill:#265462,stroke:#1a3a44,color:#ffffff
+
+    43("<div style='font-weight: bold'>Configured CLI or Desktop Agent</div><div style='font-size: 70%; margin-top: 0px'>[Software System]</div><div style='font-size: 80%; margin-top:10px'>Uses available scoped MCP<br />resources and commands; its<br />lifetime is independent of<br />the emulator session.</div>")
+    style 43 fill:#57636b,stroke:#3c454a,color:#ffffff
+
+    subgraph 2 ["Retro IDE"]
+      style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
+
+      subgraph 3 ["Retro IDE Desktop"]
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
+
+        10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+        11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+        19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
+        20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+        28("<div style='font-weight: bold'>Retro IDE MCP Host</div><div style='font-size: 70%; margin-top: 0px'>[Component: Official MCP C# SDK, Microsoft.Extensions.Hosting, ASP.NET Core]</div><div style='font-size: 80%; margin-top:10px'>Exposes tools for every<br />supported IDE feature.<br />Generates context schemas<br />from the declared public<br />ViewModel members, validates<br />scope and live context, and<br />uses shared CQRS dispatch.</div>")
+        style 28 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+        4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+        5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+        8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
+      end
+
+      38("<div style='font-weight: bold'>MCP Stdio Bridge</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, ModelContextProtocol]</div><div style='font-size: 80%; margin-top:10px'>Launched by CLI clients to<br />attach MCP tools to the<br />selected running Retro IDE<br />instance.</div>")
+      style 38 fill:#235c49,stroke:#184033,color:#ffffff
+    end
+
+    1["<div style='font-weight: bold'>Retro Developer</div><div style='font-size: 70%; margin-top: 0px'>[Person]</div><div style='font-size: 80%; margin-top:10px'>Edits, builds, runs, tests,<br />and debugs software for a<br />selected retrocomputing<br />target.</div>"]
+    style 1 fill:#265462,stroke:#1a3a44,color:#ffffff
+    38("<div style='font-weight: bold'>MCP Stdio Bridge</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, ModelContextProtocol]</div><div style='font-size: 80%; margin-top:10px'>Launched by CLI clients to<br />attach MCP tools to the<br />selected running Retro IDE<br />instance.</div>")
+    style 38 fill:#235c49,stroke:#184033,color:#ffffff
+    43("<div style='font-weight: bold'>Configured CLI or Desktop Agent</div><div style='font-size: 70%; margin-top: 0px'>[Software System]</div><div style='font-size: 80%; margin-top:10px'>Uses available scoped MCP<br />resources and commands; its<br />lifetime is independent of<br />the emulator session.</div>")
+    style 43 fill:#57636b,stroke:#3c454a,color:#ffffff
+
+    1-. "<div>1. Invoke Focus tool pane<br />using the menu, command bar,<br />or shortcut</div><div style='font-size: 70%'></div>" .->4
+    4-. "<div>2. Execute the shared<br />workbench.view.focus Toolkit<br />command</div><div style='font-size: 70%'>[ICommand]</div>" .->5
+    5-. "<div>3. Capture tool ID and live<br />public workbench context</div><div style='font-size: 70%'>[RelayCommand or AsyncRelayCommand]</div>" .->11
+    11-. "<div>4. Raise CommandRequested on<br />the registered view</div><div style='font-size: 70%'>[IView events]</div>" .->8
+    8-. "<div>5. Dispatch the typed focus<br />command</div><div style='font-size: 70%'></div>" .->10
+    10-. "<div>6. Focus the eligible<br />dockable and publish the new<br />revision</div><div style='font-size: 70%'></div>" .->20
+    8-. "<div>7. Schedule the correlated<br />result</div><div style='font-size: 70%'></div>" .->19
+    19-. "<div>8. Deliver to the originating<br />live registration</div><div style='font-size: 70%'></div>" .->11
+    43-. "<div>9. Attach a CLI client with<br />the selected workbench<br />descriptor</div><div style='font-size: 70%'>[MCP stdio]</div>" .->38
+    38-. "<div>10. Forward discovery and<br />calls over authenticated<br />loopback Streamable HTTP</div><div style='font-size: 70%'></div>" .->28
+    43-. "<div>11. A desktop client may<br />invoke the same tools<br />directly over Streamable HTTP</div><div style='font-size: 70%'>[MCP Streamable HTTP on loopback]</div>" .->28
+    28-. "<div>12. Discover the same focus<br />command and its public<br />context schema</div><div style='font-size: 70%'></div>" .->5
+    28-. "<div>13. Submit<br />workbench_focus_tool with the<br />captured ViewModel context</div><div style='font-size: 70%'></div>" .->8
+    8-. "<div>14. Validate scope, live<br />registration and revision on<br />the UI thread</div><div style='font-size: 70%'></div>" .->10
+    10-. "<div>15. Apply the same Dock focus<br />operation and publish the new<br />revision</div><div style='font-size: 70%'></div>" .->20
+    8-. "<div>16. Return the correlated<br />outcome and new public<br />context snapshot</div><div style='font-size: 70%'></div>" .->28
+    28-. "<div>17. Return the structured<br />tool result to the requesting<br />client</div><div style='font-size: 70%'>[MCP]</div>" .->43
+
+  end
+```
+
 ### MCP tool dispatch
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-McpToolDispatch.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-McpToolDispatch.mmd)
 
 ```mermaid
 graph LR
@@ -659,20 +733,20 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         12("<div style='font-weight: bold'>Editor Tab ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>One observable IView per<br />editor tab. The ViewModel<br />defines the public MCP<br />context for its workspace,<br />document, view key, and<br />revision.</div>")
         style 12 fill:#275c60,stroke:#d9a669,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         28("<div style='font-weight: bold'>Retro IDE MCP Host</div><div style='font-size: 70%; margin-top: 0px'>[Component: Official MCP C# SDK, Microsoft.Extensions.Hosting, ASP.NET Core]</div><div style='font-size: 80%; margin-top:10px'>Exposes tools for every<br />supported IDE feature.<br />Generates context schemas<br />from the declared public<br />ViewModel members, validates<br />scope and live context, and<br />uses shared CQRS dispatch.</div>")
-        style 28 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 28 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
     end
@@ -698,7 +772,7 @@ graph LR
 
 ### Tabbed document save
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-DocumentMdiSave.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-DocumentMdiSave.mmd)
 
 ```mermaid
 graph LR
@@ -714,22 +788,22 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         12("<div style='font-weight: bold'>Editor Tab ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>One observable IView per<br />editor tab. The ViewModel<br />defines the public MCP<br />context for its workspace,<br />document, view key, and<br />revision.</div>")
         style 12 fill:#275c60,stroke:#d9a669,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         9("<div style='font-weight: bold'>Document Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch for editor<br />views that register directly<br />with it. Receives their<br />events, dispatches typed<br />document requests through the<br />shared CQRS entry point, and<br />delivers results to the<br />originating tab.</div>")
         style 9 fill:#275c60,stroke:#d9a669,color:#ffffff
       end
@@ -757,7 +831,7 @@ graph LR
 
 ### Source editor workflow
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-SourceEditorWorkflow.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-SourceEditorWorkflow.mmd)
 
 ```mermaid
 graph LR
@@ -773,24 +847,24 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         12("<div style='font-weight: bold'>Editor Tab ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>One observable IView per<br />editor tab. The ViewModel<br />defines the public MCP<br />context for its workspace,<br />document, view key, and<br />revision.</div>")
         style 12 fill:#275c60,stroke:#d9a669,color:#ffffff
         18("<div style='font-weight: bold'>Source Editor</div><div style='font-size: 70%; margin-top: 0px'>[Component: AvaloniaEdit.TextEditor]</div><div style='font-size: 80%; margin-top:10px'>Renders the per-tab buffer,<br />caret, selection, undo<br />history, highlighting,<br />diagnostics links, and<br />breakpoint markers. Keeps<br />document and debugger<br />commands on the registered<br />view's dispatch path.</div>")
         style 18 fill:#275c60,stroke:#d9a669,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         25("<div style='font-weight: bold'>Media, Tests, and Diagnostics</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Presents media and snapshot<br />workflows, test results,<br />operation progress, and<br />failure evidence with<br />adapter-provided identity and<br />compatibility.</div>")
         style 25 fill:#275c60,stroke:#d9a669,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
     end
@@ -813,7 +887,7 @@ graph LR
 
 ### Language server completion
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-LanguageServerCompletion.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-LanguageServerCompletion.mmd)
 
 ```mermaid
 graph LR
@@ -832,10 +906,10 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         12("<div style='font-weight: bold'>Editor Tab ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>One observable IView per<br />editor tab. The ViewModel<br />defines the public MCP<br />context for its workspace,<br />document, view key, and<br />revision.</div>")
         style 12 fill:#275c60,stroke:#d9a669,color:#ffffff
         13("<div style='font-weight: bold'>Language Services</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET, LSP JSON-RPC client]</div><div style='font-size: 80%; margin-top:10px'>Manages configured language<br />server sessions by workspace<br />and language. Synchronizes<br />versioned editor buffers,<br />negotiates capabilities, and<br />correlates completion,<br />navigation, diagnostics, and<br />edits.</div>")
@@ -843,9 +917,9 @@ graph LR
         18("<div style='font-weight: bold'>Source Editor</div><div style='font-size: 70%; margin-top: 0px'>[Component: AvaloniaEdit.TextEditor]</div><div style='font-size: 80%; margin-top:10px'>Renders the per-tab buffer,<br />caret, selection, undo<br />history, highlighting,<br />diagnostics links, and<br />breakpoint markers. Keeps<br />document and debugger<br />commands on the registered<br />view's dispatch path.</div>")
         style 18 fill:#275c60,stroke:#d9a669,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         9("<div style='font-weight: bold'>Document Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch for editor<br />views that register directly<br />with it. Receives their<br />events, dispatches typed<br />document requests through the<br />shared CQRS entry point, and<br />delivers results to the<br />originating tab.</div>")
         style 9 fill:#275c60,stroke:#d9a669,color:#ffffff
       end
@@ -873,7 +947,7 @@ graph LR
 
 ### Workspace explorer workflow
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-WorkspaceExplorerOpen.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-WorkspaceExplorerOpen.mmd)
 
 ```mermaid
 graph LR
@@ -889,22 +963,22 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         14("<div style='font-weight: bold'>Project Explorer</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Dockable tree of project and<br />folder roots. Loads children<br />on demand, shows changes, and<br />offers Open and Reveal<br />commands for the active<br />workspace.</div>")
         style 14 fill:#275c60,stroke:#d9a669,color:#ffffff
         18("<div style='font-weight: bold'>Source Editor</div><div style='font-size: 70%; margin-top: 0px'>[Component: AvaloniaEdit.TextEditor]</div><div style='font-size: 80%; margin-top:10px'>Renders the per-tab buffer,<br />caret, selection, undo<br />history, highlighting,<br />diagnostics links, and<br />breakpoint markers. Keeps<br />document and debugger<br />commands on the registered<br />view's dispatch path.</div>")
         style 18 fill:#275c60,stroke:#d9a669,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
       36[("<div style='font-weight: bold'>Workspace Project and Folder Files</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local filesystem]</div><div style='font-size: 80%; margin-top:10px'>Contains selected projects,<br />source files, artifacts, and<br />Git worktrees and metadata<br />where present.</div>")]
@@ -935,7 +1009,7 @@ graph LR
 
 ### Git stage, commit, and push
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-GitStageCommitPush.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-GitStageCommitPush.mmd)
 
 ```mermaid
 graph LR
@@ -954,26 +1028,26 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         15("<div style='font-weight: bold'>Source Control</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Dockable repository and<br />worktree view for status,<br />diffs, staging, history,<br />branches, remotes, and<br />conflict workflows. Binds<br />registered Git commands.</div>")
         style 15 fill:#275c60,stroke:#d9a669,color:#ffffff
         16("<div style='font-weight: bold'>Git Service</div><div style='font-size: 70%; margin-top: 0px'>[Component: Native Git CLI]</div><div style='font-size: 80%; margin-top:10px'>Runs native Git for a<br />captured repository and<br />worktree. Projects status and<br />diffs, dispatches mutations<br />in context, and reports Git<br />outcomes and operation state.</div>")
         style 16 fill:#275c60,stroke:#d9a669,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
       36[("<div style='font-weight: bold'>Workspace Project and Folder Files</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local filesystem]</div><div style='font-size: 80%; margin-top:10px'>Contains selected projects,<br />source files, artifacts, and<br />Git worktrees and metadata<br />where present.</div>")]
@@ -1021,7 +1095,7 @@ graph LR
 
 ### System wait cursor
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-SystemWaitCursor.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-SystemWaitCursor.mmd)
 
 ```mermaid
 graph LR
@@ -1037,20 +1111,20 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
     end
@@ -1074,7 +1148,7 @@ graph LR
 
 ### Command localization
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-CommandLocalization.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-CommandLocalization.mmd)
 
 ```mermaid
 graph LR
@@ -1090,26 +1164,26 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         20("<div style='font-weight: bold'>IDE State (Model)</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Provides observable<br />workspace, presentation<br />culture, active document and<br />target, selected session,<br />availability, operation<br />state, interaction blocks by<br />scope, and diagnostics.</div>")
-        style 20 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 20 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         6("<div style='font-weight: bold'>Localization Service</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET localization]</div><div style='font-size: 80%; margin-top:10px'>Resolves typed text and image<br />slugs through exact locale,<br />parent locales, and bundled<br />English. Formats messages and<br />refreshes workbench<br />presentation when the UI<br />culture changes.</div>")
-        style 6 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 6 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         7[("<div style='font-weight: bold'>Locale Catalogs</div><div style='font-size: 70%; margin-top: 0px'>[Component: BCP 47 locale tags]</div><div style='font-size: 80%; margin-top:10px'>Supplies versioned catalogs<br />of strings, message patterns,<br />and local SVG or PNG<br />resources. Includes the<br />bundled default catalog and<br />validated language packs.</div>")]
-        style 7 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 7 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
       35[("<div style='font-weight: bold'>Local Workspace Settings</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local files]</div><div style='font-size: 80%; margin-top:10px'>Stores IDE layout, workspace<br />roots and explorer state,<br />preferences, language server<br />registrations, bucket<br />configuration, and project<br />settings with target preset,<br />pinned bundle, and artifact<br />references.</div>")]
@@ -1141,7 +1215,7 @@ graph LR
 
 ### Build, launch, and debug
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-BuildLaunchDebug.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-BuildLaunchDebug.mmd)
 
 ```mermaid
 graph LR
@@ -1163,14 +1237,14 @@ graph LR
       style 2 fill:#ffffff,stroke:#1b4043,color:#1b4043
 
       subgraph 3 ["Retro IDE Desktop"]
-        style 3 fill:#ffffff,stroke:#d9a669,color:#d9a669
+        style 3 fill:#ffffff,stroke:#4eb9aa,color:#4eb9aa
 
         10("<div style='font-weight: bold'>CQRS Unit of Work</div><div style='font-size: 70%; margin-top: 0px'>[Component: Custom .NET command and query handlers]</div><div style='font-size: 80%; margin-top:10px'>Owns IDE application logic.<br />Dispatches typed commands and<br />read-only queries to<br />registered handlers with<br />scoped context, validates<br />eligibility, and returns or<br />publishes their outcomes.</div>")
-        style 10 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 10 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         11("<div style='font-weight: bold'>IDE ViewModels (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm.ComponentModel and SimpleMVC]</div><div style='font-size: 80%; margin-top:10px'>Implement IView with a stable<br />ViewKey. Raise<br />CommandRequested, receive<br />correlated results on the UI<br />thread, and expose observable<br />properties through<br />ObservableObject.</div>")
-        style 11 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 11 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         19("<div style='font-weight: bold'>Avalonia UI Dispatcher</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia Dispatcher.UIThread]</div><div style='font-size: 80%; margin-top:10px'>Schedules callbacks on the UI<br />thread. The dispatch owner<br />checks its originating<br />registration inside the<br />callback before applying the<br />result.</div>")
-        style 19 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 19 fill:#235c49,stroke:#184033,color:#ffffff
         21("<div style='font-weight: bold'>Project and Launch Workflow</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Selects the target preset,<br />runs the configured build,<br />opens source diagnostics, and<br />launches or attaches after a<br />successful build.</div>")
         style 21 fill:#275c60,stroke:#d9a669,color:#ffffff
         22("<div style='font-weight: bold'>Session Coordinator</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET]</div><div style='font-size: 80%; margin-top:10px'>Opens a versioned adapter<br />session, owns its lifetime<br />and bundle lease, routes<br />typed capability requests,<br />and projects state, control<br />events, and bounded media<br />streams.</div>")
@@ -1184,11 +1258,11 @@ graph LR
         32("<div style='font-weight: bold'>UAE Adapter</div><div style='font-size: 70%; margin-top: 0px'>[Component: .NET; desktop-facing transport pending]</div><div style='font-size: 80%; margin-top:10px'>Translates UAE40 profile and<br />session operations. Exposes<br />UAE-specific debugger data<br />through optional extensions.</div>")
         style 32 fill:#275c60,stroke:#d9a669,color:#ffffff
         4("<div style='font-weight: bold'>Workbench and Docking (View)</div><div style='font-size: 70%; margin-top: 0px'>[Component: Avalonia and Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Hosts menus, command bars,<br />keyboard bindings, documents,<br />and docked tools. Presents<br />command metadata and<br />localization, and applies the<br />system wait cursor to<br />logically blocked UI.</div>")
-        style 4 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 4 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         5("<div style='font-weight: bold'>Predefined Command Catalog</div><div style='font-size: 70%; margin-top: 0px'>[Component: CommunityToolkit.Mvvm and typed .NET requests]</div><div style='font-size: 80%; margin-top:10px'>Registers typed IDE commands<br />and queries with stable IDs<br />and required capabilities.<br />Pairs UI commands with<br />Toolkit bindings and<br />localized metadata. Supplies<br />the MCP tool registry.</div>")
-        style 5 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 5 fill:#275c60,stroke:#4eb9aa,color:#ffffff
         8("<div style='font-weight: bold'>Main MVC Controller</div><div style='font-size: 70%; margin-top: 0px'>[Component: GPS.SimpleMVC 2.0.0]</div><div style='font-size: 80%; margin-top:10px'>Owns dispatch and result<br />delivery for views registered<br />directly with it. Provides<br />the shared execution entry<br />point for typed requests from<br />all controllers into the<br />custom Unit of Work.</div>")
-        style 8 fill:#275c60,stroke:#d9a669,color:#ffffff
+        style 8 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       end
 
     end
@@ -1228,7 +1302,7 @@ graph LR
 
 ### Windows deployment
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-WindowsDeployment.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-WindowsDeployment.mmd)
 
 ```mermaid
 graph LR
@@ -1241,9 +1315,9 @@ graph LR
       style 170 fill:#ffffff,stroke:#1b4043,color:#ffffff
 
       171("<div style='font-weight: bold'>Retro IDE Desktop</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, Avalonia, Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Owns the workbench, user<br />workflows, selected-session<br />state, and emulator adapter<br />components.</div>")
-      style 171 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 171 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       172("<div style='font-weight: bold'>MCP Stdio Bridge</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, ModelContextProtocol]</div><div style='font-size: 80%; margin-top:10px'>Launched by CLI clients to<br />attach MCP tools to the<br />selected running Retro IDE<br />instance.</div>")
-      style 172 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 172 fill:#235c49,stroke:#184033,color:#ffffff
       174[("<div style='font-weight: bold'>Local Workspace Settings</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local files]</div><div style='font-size: 80%; margin-top:10px'>Stores IDE layout, workspace<br />roots and explorer state,<br />preferences, language server<br />registrations, bucket<br />configuration, and project<br />settings with target preset,<br />pinned bundle, and artifact<br />references.</div>")]
       style 174 fill:#275c60,stroke:#d9a669,color:#ffffff
       176[("<div style='font-weight: bold'>Workspace Project and Folder Files</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local filesystem]</div><div style='font-size: 80%; margin-top:10px'>Contains selected projects,<br />source files, artifacts, and<br />Git worktrees and metadata<br />where present.</div>")]
@@ -1276,7 +1350,7 @@ graph LR
 
 ### Linux deployment
 
-[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/fecb1622ac493f51e86612ddb30522d8d64b131b/docs/architecture/structurizr/versions/design-12-mcp-viewmodel-context/exports/mermaid/structurizr-LinuxDeployment.mmd)
+[Versioned Mermaid source](https://github.com/sharpninja/retro-ide/blob/bbac29422f5a50405303b5edbc627f4604768cd9/docs/architecture/structurizr/versions/implementation-01-workbench-mcp-candidate/exports/mermaid/structurizr-LinuxDeployment.mmd)
 
 ```mermaid
 graph LR
@@ -1289,9 +1363,9 @@ graph LR
       style 190 fill:#ffffff,stroke:#1b4043,color:#ffffff
 
       191("<div style='font-weight: bold'>Retro IDE Desktop</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, Avalonia, Dock.Avalonia]</div><div style='font-size: 80%; margin-top:10px'>Owns the workbench, user<br />workflows, selected-session<br />state, and emulator adapter<br />components.</div>")
-      style 191 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 191 fill:#275c60,stroke:#4eb9aa,color:#ffffff
       192("<div style='font-weight: bold'>MCP Stdio Bridge</div><div style='font-size: 70%; margin-top: 0px'>[Container: .NET, ModelContextProtocol]</div><div style='font-size: 80%; margin-top:10px'>Launched by CLI clients to<br />attach MCP tools to the<br />selected running Retro IDE<br />instance.</div>")
-      style 192 fill:#275c60,stroke:#d9a669,color:#ffffff
+      style 192 fill:#235c49,stroke:#184033,color:#ffffff
       194[("<div style='font-weight: bold'>Local Workspace Settings</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local files]</div><div style='font-size: 80%; margin-top:10px'>Stores IDE layout, workspace<br />roots and explorer state,<br />preferences, language server<br />registrations, bucket<br />configuration, and project<br />settings with target preset,<br />pinned bundle, and artifact<br />references.</div>")]
       style 194 fill:#275c60,stroke:#d9a669,color:#ffffff
       196[("<div style='font-weight: bold'>Workspace Project and Folder Files</div><div style='font-size: 70%; margin-top: 0px'>[Container: Local filesystem]</div><div style='font-size: 80%; margin-top:10px'>Contains selected projects,<br />source files, artifacts, and<br />Git worktrees and metadata<br />where present.</div>")]

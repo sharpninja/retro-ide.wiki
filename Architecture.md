@@ -12,6 +12,10 @@ The [emulator adapter contract](Emulator-Adapter-Contract) defines the .NET fact
 
 Retro IDE exposes every supported feature as an MCP tool using the official .NET MCP hosting extensions. ViewModels define the public context contracts for those tools. CLI and desktop clients attach to the same IDE session and dispatch typed operations through the shared controller and CQRS handlers. [MCP tool contract](MCP-Tools)
 
+## Phase 01 implementation
+
+The [candidate C4 model](C4-Model) records the running Avalonia workbench, shared focus command and both MCP transports. The hosted tools cover context read and tool focus. The desktop persists dock layout independently of emulator state. The [verification receipt](Phase-01-Verification) describes the separate input-free Windows and isolated Linux test runs. Backend adapters, editor, Git and LSP integration are later increments.
+
 ## MVVM Toolkit, SimpleMVC, and CQRS
 
 Avalonia menus, command bars, and keyboard bindings use the predefined command catalog. Each registration provides a stable ID and one shared `ICommand` instance per activation scope. A preset supplies target data to the command. [Avalonia commanding](https://docs.avaloniaui.net/docs/input-interaction/commanding)
