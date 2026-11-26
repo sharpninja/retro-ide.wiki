@@ -1,8 +1,8 @@
 # PLAN-RETROIDE-001 — Retro IDE BDPv4 implementation plan
 
-**Status.** Phases 01 and 02 were accepted on 2026-11-26. Phase 03 is next. [Phase 01 verification](Phase-01-Verification) · [Phase 02 verification](Phase-02-Verification)
+**Status.** Phases 01 and 02 were accepted on 2026-11-26. Phase 03 is in development. [Phase 01 verification](Phase-01-Verification) · [Phase 02 verification](Phase-02-Verification)
 
-**Baseline.** The original Retro IDE QBrain baseline has 15 functional, 15 technical, and 15 testing records across 15 mappings and 176 acceptance criteria. The current requirements also include the debugger CPU and emulator machine description groups in the traceability table below. Published source `e066c7325f3ad3c9a14c1310fbeba0c8b531edda` and wiki `13fc5aa1f0729e0879e9e515824ce2d9d56d4cb7` document local validation. [Published architecture](https://github.com/sharpninja/retro-ide/wiki/Architecture) · [MCP Tools](https://github.com/sharpninja/retro-ide/wiki/MCP-Tools) · [Accepted Phase 01 C4 model](https://github.com/sharpninja/retro-ide/blob/d0a369f275fc8c4d455b892647920ca143e19c12/docs/architecture/structurizr/versions/implementation-01-workbench-mcp/manifest.json)
+**Baseline.** The original Retro IDE QBrain baseline has 15 functional, 15 technical, and 15 testing records across 15 mappings and 176 acceptance criteria. The current requirements also include the debugger CPU and emulator machine description groups in the traceability table below. Published source `e066c7325f3ad3c9a14c1310fbeba0c8b531edda` and wiki `13fc5aa1f0729e0879e9e515824ce2d9d56d4cb7` document local validation. [Published architecture](https://github.com/sharpninja/retro-ide/wiki/Architecture) · [MCP Tools](https://github.com/sharpninja/retro-ide/wiki/MCP-Tools) · [Accepted Phase 01 C4 model](https://github.com/sharpninja/retro-ide/blob/019b0382b469003afeeca7ca6b5756e5556055cb/docs/architecture/structurizr/versions/implementation-01-workbench-mcp/manifest.json)
 
 ## Goal and V²
 
@@ -98,7 +98,7 @@ The renewed delivery at `61a312e` passed 130 managed tests per host, Linux Remot
 | 02B · Source tabs | Diagnostic-fixture line and column navigation passed five focused cases. Independent buffer, caret, selection and undo through float and redock, find/replace, and syntax fallback passed 11 focused cases. |
 | 02C · Localization | Pack validation passed seven focused cases. Isolated builds also rejected a missing bundled command icon and a missing pane title. Eleven cases covered live labels, icons, accessibility, RTL, stable shortcuts, expanded pseudo-localized labels, and persisted locale. |
 
-All seven incomplete test-first entries from `60457dc` now have criterion-specific proof before the renewed delivery. Phase 02 accepts diagnostic-fixture navigation. Live build diagnostics are in Phase 05, and debugger source navigation and gutter breakpoints are in Phase 06. [Phase 02 C4 snapshot](https://github.com/sharpninja/retro-ide/blob/d0a369f275fc8c4d455b892647920ca143e19c12/docs/architecture/structurizr/versions/implementation-02-workspace-editor-localization/manifest.json)
+All seven incomplete test-first entries from `60457dc` now have criterion-specific proof before the renewed delivery. Phase 02 accepts diagnostic-fixture navigation. Live build diagnostics are in Phase 05, and debugger source navigation and gutter breakpoints are in Phase 06. [Phase 02 C4 snapshot](https://github.com/sharpninja/retro-ide/blob/019b0382b469003afeeca7ca6b5756e5556055cb/docs/architecture/structurizr/versions/implementation-02-workspace-editor-localization/manifest.json)
 
 ### 03 — Git, terminal, and language servers
 

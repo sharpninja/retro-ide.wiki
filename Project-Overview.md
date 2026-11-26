@@ -4,7 +4,9 @@ Retro IDE is a shared Windows and Linux development environment for retrocomputi
 
 Phases 01 and 02 passed independent review and native UI verification on Windows and Linux. Phase 02 passed 130 managed tests per host. [Phase 01 verification](Phase-01-Verification) · [Phase 02 verification](Phase-02-Verification)
 
-The initial target presets are [UAE](https://github.com/sharpninja/retro-ide/blob/d0a369f275fc8c4d455b892647920ca143e19c12/profiles/uae.json), [VICE](https://github.com/sharpninja/retro-ide/blob/d0a369f275fc8c4d455b892647920ca143e19c12/profiles/vice.json), and [ViceSharp](https://github.com/sharpninja/retro-ide/blob/d0a369f275fc8c4d455b892647920ca143e19c12/profiles/vice-sharp.json). Each selects an emulator bundle from the planned **Emulators** manager. The [bundle publishing and adapter design](Architecture#emulator-bundles-and-buckets) describes the catalog, package lifecycle, and integration for each target.
+Phase 03 covers Git, the integrated terminal, language servers, and shared operation handles. [Phase 03 plan](Implementation-Plan#03--git-terminal-and-language-servers)
+
+The initial target presets are [UAE](https://github.com/sharpninja/retro-ide/blob/019b0382b469003afeeca7ca6b5756e5556055cb/profiles/uae.json), [VICE](https://github.com/sharpninja/retro-ide/blob/019b0382b469003afeeca7ca6b5756e5556055cb/profiles/vice.json), and [ViceSharp](https://github.com/sharpninja/retro-ide/blob/019b0382b469003afeeca7ca6b5756e5556055cb/profiles/vice-sharp.json). Each selects an emulator bundle from the planned **Emulators** manager. The [bundle publishing and adapter design](Architecture#emulator-bundles-and-buckets) describes the catalog, package lifecycle, and integration for each target.
 
 The debugger design describes how an emulator package supplies the machine configuration and platform-specific debugger layouts. The [package debugger storyboard](Wireframes-and-Storyboards#stb17-package-debugger) follows the workflow through CPU selection, clock phases, banking, and the memory display byte-order preference.
 
