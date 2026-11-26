@@ -62,6 +62,18 @@ Scope: layer-1+
 - [ ] In the tabbed MDI reference design, each editor tab implements IView and registers directly with DocumentController. The active tab supplies the document command binding. The chosen command captures the document ID and editor registration at invocation.
 - [x] Publish interaction blocks by operation and UI scope. Apply Avalonia StandardCursorType.Wait to the affected surfaces on the UI thread, keep paint and available input responsive, and clear the temporary override once all covering operations release their blocks on completion, failure, or cancellation. (evidence: 2026-11-26 Phase 01D AGREE 100/100. Win32 and Linux RemoteControl verified the Avalonia Wait overlay, rendering, available commands and restoration. Isolated Linux separately sampled effective OS cursor behavior. docs/receipts/phase-01-workbench-mcp.md.)
 
+## TR-RETRO-CPU-016
+
+**CPU model, debugger rendering, and byte order contract** — Keep reusable CPU model and variant definitions separate from live emulator observations. Render normalized debugger data using the selected platform display profile and a scoped byte-order preference.
+**Covered by:** FR: FR-RETRO-016; TEST: TEST-RETRO-016
+**Status:** pending
+Scope: layer-1+
+**Acceptance Criteria:**
+- [ ] Resolve a declared CPU family, exact model, and variant to register and flag widths, instruction encodings, addressing modes, byte order, architectural address limits, and timing and clock-phase semantics. Preserve explicit unknown or unsupported values and identify metadata version.
+- [ ] Represent nominal, conditional, and observed timing separately. Normalize timestamps or cycle counts in the relevant clock domain and describe phase or bus events only when the provider supplies them. Preserve negotiated operation capabilities.
+- [ ] Use versioned platform display profiles for shared disassembly rows and memory groups. Preserve stable CPU, address-space, bank or segment, and location identity across view and tool modes. Render scoped bounded ranges and adopt the corresponding address notation and column defaults without hard-coded backend names.
+- [ ] Resolve the effective display byte order from an explicit Little-endian or Big-endian user preference, otherwise the selected address space default, otherwise the declared emulator machine or CPU default. Preview typed multibyte values accordingly while preserving bytes, actual CPU configuration, and instruction decoding. When the provider cannot supply the default, surface it as unknown until the user chooses a display interpretation.
+
 ## TR-RETRO-DEBUG-004
 
 **Debugger, console, and guest inspection tools contract** — Use machine metadata and optional extensions to present address spaces, registers, device inspectors, symbol resolution, and guest features.
@@ -142,6 +154,17 @@ Scope: layer-1+
 - [ ] Synchronize open, changed, saved, and closed documents according to capabilities. Use monotonic document versions, correct file URIs, and the negotiated character encoding with UTF-16 fallback.
 - [ ] Correlate requests and results by server session, workspace, and versioned document. Cancel superseded work, discard stale replies, and deliver results only to the originating registered editor on the Avalonia UI thread.
 - [ ] Validate workspace edit targets and document versions before routing supported changes through the owning controller and CQRS. Preserve unsaved buffers and advertise only supported edit and failure-handling capabilities.
+
+## TR-RETRO-MACHINE-017
+
+**Versioned debugger target descriptor and map revisions** — Carry a typed machine descriptor over the existing versioned emulator session contract alongside scoped capability and state revisions.
+**Covered by:** FR: FR-RETRO-017; TEST: TEST-RETRO-017
+**Status:** pending
+Scope: layer-1+
+**Acceptance Criteria:**
+- [ ] Negotiate a versioned session-bound machine descriptor with stable instance and CPU IDs, an exact model/variant reference, hardware and address-space default byte order, supported clock domains, profile reference, address width and units, explicit region ranges and permissions, and mapping identity for banks, overlays, mirrors or segments when present.
+- [ ] Publish the initial descriptor and revision and apply ordered map changes or reload a current snapshot after a gap. Validate selected instance, CPU, address-space scope, range bounds and applicable mapping revision before reads, presentation, or writes. Resolve overlapping regions by an explicit mapping policy and distinguish side-effect-free inspection from device reads.
+- [ ] Validate version and descriptor fields before use, reject malformed ranges and ambiguous mappings, and present stable unavailable outcomes for missing descriptions or unsupported optional fields. Continue successfully negotiated common session capabilities and documented safe raw inspection.
 
 ## TR-RETRO-MCP-015
 

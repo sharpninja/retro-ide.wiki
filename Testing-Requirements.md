@@ -159,3 +159,22 @@ Verify the official SDK integration, complete tool inventory, equivalent desktop
 - [ ] Reject an unauthorized client, wrong workspace, stale revision, or missing backend capability. Confirm rejected calls have no unintended effect, and verify Git and emulator operations preserve domain permissions.
 - [ ] Verify async progress, operation retrieval, cancellation, and bounded diagnostic or image results. Exercise clients with and without the negotiated Tasks extension.
 - [x] Compare discovered MCP context schemas with the public ViewModel contract, round-trip a captured context into a tool call, and verify closed registrations, mismatched workspace or target, stale revisions, and undeclared ViewModel members are handled correctly. (evidence: 2026-11-26 Phase 01C AGREE 99/99. UI and both MCP transports exercised the same selected workbench with typed results, public ViewModel context and scoped grants. See the accepted 01C findings in docs/receipts/phase-01-reentrant-layout-hv.md and production regression in docs/receipts/phase-01-workbench-mcp.md.)
+
+### TEST-RETRO-016
+
+Verify the debugger CPU model, timing, normalized views and byte-order preference using independent fixtures on Windows and Linux.
+
+**Acceptance Criteria:**
+- [ ] In CpuFamilyDebuggerTests, cover 6502, 6809, Z80, 8080, 8086, 6800, and 68000 with independent register/flag reference cases and known byte encodings for representative instructions, addressing modes, timing conditions and invalid opcodes. Verify FR-RETRO-016#ac-debugger-cpu-families and TR-RETRO-CPU-016#ac-cpu-reference-model.
+- [ ] In CpuClockPhaseTests, verify nominal and conditional cycle counts and a deterministic clock-domain phase and bus-event sequence. Verify a matching supported cycle or phase step and unavailable controls when telemetry is absent. Cover FR-RETRO-016#ac-debugger-cpu-timing and TR-RETRO-CPU-016#ac-cpu-timing-provenance.
+- [ ] In PlatformDebuggerViewTests, compare disassembly and memory layouts with independent fixtures for the declared platforms. Verify address width, bytes, mnemonic or equivalent instruction text, optional symbols, region bounds, and distinct banked or segmented addresses. Cover FR-RETRO-016#ac-debugger-platform-views and TR-RETRO-CPU-016#ac-debugger-layout-contract.
+- [ ] In DebuggerByteOrderTests, use known multibyte sequences under distinct emulator and address-space defaults. Verify selection, persistence across restart, effective order on target switch, restored Default, and unavailable metadata. Assert unchanged bytes, execution state, and instruction decode. Cover FR-RETRO-016#ac-debugger-endian-toggle and TR-RETRO-CPU-016#ac-debugger-endian-precedence.
+
+### TEST-RETRO-017
+
+Verify a deterministic adapter-to-debugger descriptor contract, mapping changes, compatibility, and shipped emulator provider translations on their supported hosts.
+
+**Acceptance Criteria:**
+- [ ] In MachineDescriptorConformanceTests, launch and attach fixtures with distinct CPU variants and one multi-CPU target. Verify exact descriptor identity, clock, byte order, region limits and profile references. Exercise the advertised machine description path on each shipped adapter and verify normalized values. Cover FR-RETRO-017#ac-machine-description-discovery and TR-RETRO-MACHINE-017#ac-descriptor-schema.
+- [ ] In MachineMemoryMapTests, switch a bank or overlay and reconnect after an event gap. Verify current boundaries, map revision, and selected-instance scoping for disassembly and memory. Exercise stale and wrong-target operations, region boundaries, and device access limits. Cover FR-RETRO-017#ac-machine-description-live-map and TR-RETRO-MACHINE-017#ac-descriptor-revision.
+- [ ] In MachineDescriptorCompatibilityTests, exercise missing descriptors, unknown profiles, incompatible versions, malformed limits and ambiguous overlaps. Verify safe advertised raw inspection and common session handling remain available and state from another instance is never reused. Cover FR-RETRO-017#ac-machine-description-legacy and TR-RETRO-MACHINE-017#ac-descriptor-compatibility.

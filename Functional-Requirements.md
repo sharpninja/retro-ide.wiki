@@ -142,3 +142,22 @@ Scope: layer-1+
 - [ ] Long-running features expose progress, status, result, and cancellation. Large results provide readable chunks or supported MCP media content.
 - [x] An MCP client can discover and read the public context of a registered IDE ViewModel and reuse it to address the same workspace, document, or view in a tool invocation. (evidence: 2026-11-26 Phase 01C AGREE 99/99. UI and both MCP transports exercised the same selected workbench with typed results, public ViewModel context and scoped grants. See the accepted 01C findings in docs/receipts/phase-01-reentrant-layout-hv.md and production regression in docs/receipts/phase-01-workbench-mcp.md.)
 
+## FR-RETRO-016 CPU-aware debugger and platform views
+
+Inspect 6502, 6809, Z80, 8080, 8086, 6800, and 68000 family targets using accurate CPU metadata and platform-appropriate register, disassembly, timing, and memory views. Let the user follow the emulator byte-order default or choose a persistent display preference.
+Scope: layer-1+
+**Acceptance Criteria:**
+- [ ] For each 6502, 6809, Z80, 8080, 8086, 6800, and 68000 family, select an identified CPU and display the register set, flags, opcode and instruction decoding for the configured model or variant. Unknown instructions or unsupported variants retain raw byte and register inspection where available.
+- [ ] Show applicable instruction timing and clock-phase or bus-cycle operation for the selected CPU. Distinguish documented cycles and conditional timing from live cycle and phase observations. Enable cycle or phase stepping when the selected session advertises it and show its availability otherwise.
+- [ ] Display disassembly and grouped memory in a consistent layout with platform-appropriate address notation, raw instruction bytes, instruction text, symbols when supplied, memory region labels, address width, and bank or segment selection where applicable. Show limits and unmapped ranges on the selected target.
+- [ ] Use the emulator-supplied byte order by default. In the debugger, provide Default, Little-endian and Big-endian display options. Persist the user preference, display the effective byte order, and let Default restore the active target or address-space default. Preserve the underlying memory bytes and target CPU decoding when changing display order.
+
+## FR-RETRO-017 Emulator-supplied debugger machine description
+
+An emulator adapter supplies the live target configuration used by the debugger, including the actual CPU, memory layout, clock information, and machine defaults. The selected instance drives the disassembly and memory presentation.
+Scope: layer-1+
+**Acceptance Criteria:**
+- [ ] On launch, attach or reconnect, a compatible emulator reports the selected machine and CPU instance or instances, specific CPU model and variant, clock information, memory spaces and regions, applicable bank or segment mappings, native byte-order defaults and platform display profile. Distinguish optional telemetry and unsupported values.
+- [ ] Apply active bank, overlay and memory-map changes to the selected instance so registers, disassembly, and memory views address the current target and distinguish ROM, RAM, memory-mapped devices, and unmapped ranges. Preserve instance isolation when switching or reconnecting.
+- [ ] Keep compatible raw machine inspection usable when the emulator advertises it and a detailed description, optional field or supported profile is unavailable. Surface the missing detail and avoid applying another instance or CPU profile.
+

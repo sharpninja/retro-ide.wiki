@@ -21,7 +21,7 @@ The Phase 01 writeback records 8 functional, 16 technical, and 10 test criteria 
 | 01C | EXEC-TODO-003 | AGREE | 99 | 99 |
 | 01D | EXEC-TODO-004 | AGREE | 100 | 100 |
 
-[Functional requirements](Functional-Requirements) · [Technical requirements](Technical-Requirements) · [Testing requirements](Testing-Requirements)
+QBrain preserves the per-task acceptance evidence and the paired records of the independent review. The task IDs above identify those records.
 
 ## Reconciled independent review
 
