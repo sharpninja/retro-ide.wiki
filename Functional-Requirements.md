@@ -5,7 +5,7 @@
 Operate and debug emulator sessions from a common dockable desktop on Windows and Linux.
 Scope: layer-1+
 **Acceptance Criteria:**
-- [ ] Dock, tab, drag out into a separate window, and redock a supported tool pane on each target host.
+- [x] Dock, tab, drag out into a separate window, and redock a supported tool pane on each target host. (evidence: 2026-11-26 Phase 01A AGREE 100/100. Isolated Linux X11/XTEST tab, native tear-away and redock passed. Approved Win32 SharpNinja.Avalonia.RemoteControl verified tab selection, a distinct HWND and redock to the original group and root. See docs/receipts/phase-01-workbench-mcp.md, 01A and reconciled HV.)
 - [ ] Save and restore a layout across desktop restarts while the emulator session remains independently accessible.
 - [ ] Open supported Emulation, console, logs, debugger, snapshot, test, and agent activity views scoped to the selected instance.
 
@@ -60,19 +60,19 @@ Scope: layer-1+
 Use menus and command bars to invoke the same predefined IDE actions with consistent availability and outcomes.
 Scope: layer-1+
 **Acceptance Criteria:**
-- [ ] Equivalent menu and command-bar entries resolve to the same predefined command and invoke the same operation for the same workspace context.
+- [x] Equivalent menu and command-bar entries resolve to the same predefined command and invoke the same operation for the same workspace context. (evidence: 2026-11-26 Phase 01B AGREE 100/100 and Phase 01D AGREE 100/100. Shared Toolkit command, descriptor label and icon, desktop bindings and duplicate-gesture rejection were verified with passing managed and native tests. docs/receipts/phase-01-workbench-mcp.md.)
 - [ ] When the active target, instance, or operation state changes, both surfaces show the resulting command availability. An unavailable invocation produces no operation.
 - [ ] Build Project runs only the build. Start Debugging builds and launches only on success. Both surfaces display progress and source diagnostics from the same model.
-- [ ] A UI command delivers its result on the Avalonia UI thread to the registered view that raised the request, even when focus or docking has changed. A closed or replaced view receives no callback.
+- [x] A UI command delivers its result on the Avalonia UI thread to the registered view that raised the request, even when focus or docking has changed. A closed or replaced view receives no callback. (evidence: 2026-11-26 Phase 01B AGREE 100/100. The reviewer verified SimpleMVC ownership and registration, typed CQRS, one dispatch per request, Toolkit eligibility and cancellation, and Avalonia results delivered to the originating live view. See the accepted 01B findings in docs/receipts/phase-01-reentrant-layout-hv.md.)
 - [ ] In the tabbed document editor, document commands use the active editor tab. Switching tabs after invoking Save keeps the captured document and originating editor as the pending request target and result recipient.
-- [ ] While a background operation logically blocks interaction, the affected UI shows the platform wait cursor. Available controls remain responsive and keep their normal cursor. The normal cursor returns when the interaction block clears.
+- [x] While a background operation logically blocks interaction, the affected UI shows the platform wait cursor. Available controls remain responsive and keep their normal cursor. The normal cursor returns when the interaction block clears. (evidence: 2026-11-26 Phase 01D AGREE 100/100. Win32 and Linux RemoteControl verified the Avalonia Wait overlay, rendering, available commands and restoration. Isolated Linux separately sampled effective OS cursor behavior. docs/receipts/phase-01-workbench-mcp.md.)
 
 ## FR-RETRO-008 Command presentation and IDE localization
 
 Show each registered IDE command with its icon, localized label, and default keyboard shortcut. Resolve IDE-owned strings and images from stable resource slugs.
 Scope: layer-1+
 **Acceptance Criteria:**
-- [ ] A command's label, icon, and displayed default shortcut come from the same descriptor in the menu and command bar. The keyboard binding invokes the same eligible command in its activation scope.
+- [x] A command's label, icon, and displayed default shortcut come from the same descriptor in the menu and command bar. The keyboard binding invokes the same eligible command in its activation scope. (evidence: 2026-11-26 Phase 01B AGREE 100/100 and Phase 01D AGREE 100/100. Shared Toolkit command, descriptor label and icon, desktop bindings and duplicate-gesture rejection were verified with passing managed and native tests. docs/receipts/phase-01-workbench-mcp.md.)
 - [ ] Selecting the IDE display language refreshes strings, images, accessible names, and layout direction in open windows and persists the selection. Command actions and default bindings remain stable across locales.
 - [ ] A partially translated pack uses the first available text or image per slug from the selected locale, parent locales, and bundled English, in that order.
 
@@ -137,8 +137,8 @@ Use the official .NET MCP SDK and Microsoft hosting extensions to expose every s
 Scope: layer-1+
 **Acceptance Criteria:**
 - [ ] Every supported IDE feature operation has a discoverable MCP tool with stable identity and typed parameters, including the workbench, editor, language servers, Git, terminal, build and test, emulators, provider-dependent debugging, media, and agent operations.
-- [ ] CLI and desktop agent clients attach to the same selected IDE instance using stdio and loopback Streamable HTTP. Calls operate in their granted workspace and capability context.
-- [ ] A supported tool produces the same modeled effect and domain result as its desktop feature. The client gets a structured result and affected workbench state is updated.
+- [x] CLI and desktop agent clients attach to the same selected IDE instance using stdio and loopback Streamable HTTP. Calls operate in their granted workspace and capability context. (evidence: 2026-11-26 Phase 01C AGREE 99/99. UI and both MCP transports exercised the same selected workbench with typed results, public ViewModel context and scoped grants. See the accepted 01C findings in docs/receipts/phase-01-reentrant-layout-hv.md and production regression in docs/receipts/phase-01-workbench-mcp.md.)
+- [x] A supported tool produces the same modeled effect and domain result as its desktop feature. The client gets a structured result and affected workbench state is updated. (evidence: 2026-11-26 Phase 01C AGREE 99/99. UI and both MCP transports exercised the same selected workbench with typed results, public ViewModel context and scoped grants. See the accepted 01C findings in docs/receipts/phase-01-reentrant-layout-hv.md and production regression in docs/receipts/phase-01-workbench-mcp.md.)
 - [ ] Long-running features expose progress, status, result, and cancellation. Large results provide readable chunks or supported MCP media content.
-- [ ] An MCP client can discover and read the public context of a registered IDE ViewModel and reuse it to address the same workspace, document, or view in a tool invocation.
+- [x] An MCP client can discover and read the public context of a registered IDE ViewModel and reuse it to address the same workspace, document, or view in a tool invocation. (evidence: 2026-11-26 Phase 01C AGREE 99/99. UI and both MCP transports exercised the same selected workbench with typed results, public ViewModel context and scoped grants. See the accepted 01C findings in docs/receipts/phase-01-reentrant-layout-hv.md and production regression in docs/receipts/phase-01-workbench-mcp.md.)
 
