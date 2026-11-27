@@ -29,4 +29,4 @@ Neither managed suite recorded a failure or skip. Linux built the Windows runtim
 
 The renewed delivery followed the criterion-specific reference cases and their deliberate fault controls, then real failures at the missing feature boundaries of the accepted Phase 01 runtime. The independent reviewer checked all four final test result files, 34 focused test result files and all 96 source inputs. The earlier delivery at `60457dc` remains in the historical record with its original evidence limitations. QBrain retains the full independent verdict, paired streams and the accepted criteria. Verdict SHA-256 `3a099f0f7063da03e2c09f8f14f5e1299d7766133482d58040024b7b38f92aa9`.
 
-[Accepted C4 snapshot](https://github.com/sharpninja/retro-ide/blob/019b0382b469003afeeca7ca6b5756e5556055cb/docs/architecture/structurizr/versions/implementation-02-workspace-editor-localization/manifest.json)
+[Accepted C4 snapshot](https://github.com/sharpninja/retro-ide/blob/989b01da5258b69ad5d875f4993f66a7cbc3d323/docs/architecture/structurizr/versions/implementation-02-workspace-editor-localization/manifest.json)
