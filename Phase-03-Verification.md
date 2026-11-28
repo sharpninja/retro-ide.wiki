@@ -1,6 +1,6 @@
 # Phase 03 acceptance
 
-Retro IDE Phase 03 passed independent HV at **99/100 accuracy and 98/100 completeness** on revision `ca9ae78c4d90bd16caba4e448d4596b2e2a22cda`. GPT-6.2-SOL High reviewed the frozen candidate on LEGION2 on November 27, 2026. The acceptance threshold was 98 in both dimensions. [Independent verdict](https://github.com/sharpninja/retro-ide/blob/989b01da5258b69ad5d875f4993f66a7cbc3d323/docs/receipts/hv/20261127T132143-phase-03-accepted.verdict.md) · [Phase 03 plan](Implementation-Plan#03--git-terminal-and-language-servers)
+Retro IDE Phase 03 passed independent HV at **99/100 accuracy and 98/100 completeness** on revision `ca9ae78c4d90bd16caba4e448d4596b2e2a22cda`. GPT-6.2-SOL High reviewed the frozen candidate on LEGION2 on November 27, 2026. The acceptance threshold was 98 in both dimensions. [Independent verdict](https://github.com/sharpninja/retro-ide/blob/83099a15d8fac5d528708a192c5ddc4b100d3067/docs/receipts/hv/20261127T132143-phase-03-accepted.verdict.md) · [Phase 03 plan](Implementation-Plan#03--git-terminal-and-language-servers)
 
 | Task | Decision | Evidence |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Retro IDE Phase 03 passed independent HV at **99/100 accuracy and 98/100 complet
 
 Linux and LEGION2 each passed 284 managed tests and the native RemoteControl run. Windows executed 237 hash-verified binary files built on Linux with NuGet audit enabled. Linux passed all 32 selected Git 2.53 compatibility cases. The Nuke traceability run verified 187 test links, 32 public contracts, and 32 criteria against the QBrain export.
 
-The [Phase 03 C4 snapshot](https://github.com/sharpninja/retro-ide/blob/989b01da5258b69ad5d875f4993f66a7cbc3d323/docs/architecture/structurizr/versions/implementation-03-git-terminal-language-servers/manifest.json) pins the tested revision, the independent verdict hash, and 28 validated views.
+The [Phase 03 C4 snapshot](https://github.com/sharpninja/retro-ide/blob/83099a15d8fac5d528708a192c5ddc4b100d3067/docs/architecture/structurizr/versions/implementation-03-git-terminal-language-servers/manifest.json) pins the tested revision, the independent verdict hash, and 28 validated views.
 
 The earlier build reproduced six operations that wrote to a checkout after its Git metadata was replaced. The accepted build rejects branch create, switch, rename and delete and both reviewed patch layers before mutation. Each test checks that the old refs, HEAD, index, and targeted file remain unchanged. The same acquisition check covers built-in writes to existing worktrees. [Git integration](Git-Integration)
 
